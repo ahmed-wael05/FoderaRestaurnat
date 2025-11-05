@@ -1,0 +1,107 @@
+/* تنسيق عام للمودال */
+.main .modal-content {
+  border-radius: 12px;
+  padding: 20px 25px;
+  background-color: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  margin: auto;
+
+
+}
+
+/* الهيدر */
+.header {
+  border: none;
+  text-align: center;
+
+
+}
+
+.titleModal {
+  color: var(--TitleColor, #333);
+  font-weight: 600;
+  font-size: 1.4rem;
+
+
+}
+
+/* الفورم */
+.main-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+
+
+  
+}
+
+/* مجموعة zip & mobile */
+.main-modal .info {
+  display: flex;
+
+  gap: 10px;
+  justify-content: space-between;
+
+}
+
+.main-modal .info input {
+  width: 50%;
+
+
+}
+
+/* الحقول */
+input,
+.dropItems {
+  border: 1.8px solid #e0e0e0;
+  padding: 10px;
+  outline: none;
+  border-radius: 6px;
+  transition: border 0.2s, box-shadow 0.2s;
+  font-size: 14px;
+}
+
+input:focus,
+.dropItems:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+
+}
+
+.dropItems option {
+  font-size: 14px;
+
+}
+
+/* الفوتر */
+.footer {
+  display: flex;
+  justify-content: center;
+  border: none;
+  margin-top: 15px;
+
+}
+
+/* الزرار */
+.footer button {
+  background-color: #007bff;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.footer button:hover {
+  background-color: #0056b3;
+}
+.footer button:active {
+  transform: scale(0.98);
+}
+.footer button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+

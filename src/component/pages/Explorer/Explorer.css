@@ -1,0 +1,73 @@
+.Explorer {
+  margin: 50px 0;
+  text-align: center;
+}
+
+.Explorer h1 {
+  color: #43121d;
+  font-weight: 600;
+  margin: 20px 0;
+}
+
+.Explorer .parag {
+  margin: 20px 200px;
+}
+
+@media (max-width: 992px) {
+  .Explorer .parag {
+    margin: 20px 0;
+  }
+}
+
+.Explorer .card {
+  border: none;
+  z-index: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Explorer .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.Explorer .image {
+  border-radius: 10px;
+  object-fit: cover;
+  height: 220px; /* ثبات ارتفاع الصور */
+}
+
+.Explorer .row.cards-row {
+  gap: 30px;
+  justify-content: center;
+}
+
+.Explorer .cardTitle {
+  color: #43121d;
+  font-weight: 600;
+}
+
+.Explorer .cardText span {
+  color: grey;
+  text-decoration: line-through;
+}
+
+.Explorer .row .card hr {
+  margin-top: 20px;
+  color: #777;
+  width: 100%;
+}
+
+/* تحسين responsive للـ cards */
+@media (max-width: 768px) {
+  .Explorer .row.cards-row {
+    gap: 20px;
+  }
+  .Explorer .card {
+    margin-bottom: 20px;
+  }
+  .Explorer .image {
+    height: 180px;
+  }
+}
+
+

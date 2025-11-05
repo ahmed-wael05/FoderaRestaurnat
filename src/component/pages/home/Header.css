@@ -1,0 +1,58 @@
+header {
+  background: url("../../images/header.jpg") no-repeat center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+}
+
+.main {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.info p {
+  color: #444;
+  font-size: 18px;
+}
+
+.btnLearn {
+  border: 3px solid transparent;
+  background-color: transparent;
+  font-size: 18px;
+  padding: 8px 20px;
+  margin-left: 30px;
+  box-shadow: 1px 1px 3px rgba(0,0,0,0.12);
+  transition: 0.5s;
+}
+
+.btnLearn:hover {
+  border: 3px solid var(--adressColor);
+  color: var(--adressColor);
+  box-shadow: none;
+}
+
+.btnLearn:hover i {
+  color: var(--adressColor);
+}
+
+.title {
+  font-size: 55px;
+  font-weight: bold;
+}
+
+@media (max-width: 992px) {
+  .title {
+    font-size: 45px;
+  }
+  .btnLearn {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    align-items: flex-end;
+  }
+}
+
